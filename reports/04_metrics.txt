@@ -1,0 +1,33 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                    📊 MÉTRIQUES DU PROJET                    ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📁 FICHIERS SOURCE
+52 fichiers Rust
+
+📝 LIGNES DE CODE (approximatif)
+1317 lignes de code Rust
+
+📦 DÉPENDANCES
+0 dépendances directes
+
+🧪 MODULES PRINCIPAUX
+├── api/         14 fichiers
+├── agent/       7 fichiers
+├── sandbox/     5 fichiers
+├── audit/       10 fichiers
+├── training/    3 fichiers 🆕
+├── storage/     4 fichiers
+├── config/      3 fichiers
+└── utils/       5 fichiers
+
+🎯 ENDPOINTS API
+9 routes
+
+🔍 RÈGLES D'AUDIT
+5 règles personnalisables
+
+📦 TAILLE DU PROJET
+421M total
+212K source
+421M target (compilé)

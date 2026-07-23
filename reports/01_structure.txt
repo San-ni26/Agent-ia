@@ -1,0 +1,102 @@
+📁 AGENT-CORE/
+│
+├── 📂 src/                          # CODE SOURCE PRINCIPAL
+│   ├── 📂 api/                      # API REST (Axum)
+│   │   ├── 📂 handlers/             # Gestionnaires des endpoints
+│   │   │   ├── 📄 chat.rs          # POST /api/v1/chat
+│   │   │   ├── 📄 audit.rs         # POST /api/v1/audit
+│   │   │   ├── 📄 execute.rs       # POST /api/v1/execute
+│   │   │   ├── 📄 memory.rs        # GET /api/v1/memory
+│   │   │   ├── 📄 train.rs         # POST /api/v1/train (ENTRAÎNEMENT)
+│   │   │   ├── 📄 health.rs        # GET /health
+│   │   │   └── 📄 docs.rs          # GET /docs
+│   │   ├── 📂 models/               # DTOs (Data Transfer Objects)
+│   │   │   ├── 📄 request.rs       # Structures des requêtes
+│   │   │   └── 📄 response.rs      # Structures des réponses
+│   │   ├── 📄 router.rs             # Configuration des routes
+│   │   └── 📄 mod.rs                # Module API
+│   │
+│   ├── 📂 agent/                    # 🧠 LE CERVEAU (Agent IA)
+│   │   ├── 📄 orchestrator.rs       # Boucle principale
+│   │   ├── 📄 llm_local.rs         # 🆕 LLM LOCAL (Candle)
+│   │   ├── 📄 planner.rs           # Planification des tâches
+│   │   ├── 📄 memory.rs            # Mémoire court terme
+│   │   ├── 📄 context.rs           # Contexte de conversation
+│   │   ├── 📂 prompts/              # Templates de prompts
+│   │   │   ├── 📄 system.txt
+│   │   │   ├── 📄 code_gen.txt
+│   │   │   └── 📄 audit.txt
+│   │   └── 📄 mod.rs
+│   │
+│   ├── 📂 sandbox/                  # 🔒 EXÉCUTION ISOLÉE
+│   │   ├── 📄 docker.rs            # Exécution via Docker
+│   │   ├── 📄 native.rs            # Exécution native
+│   │   ├── 📄 traits.rs            # Trait Executor
+│   │   ├── 📄 resources.rs         # Limitation CPU/RAM
+│   │   └── 📄 mod.rs
+│   │
+│   ├── 📂 audit/                    # 🔍 AUDIT DE SÉCURITÉ
+│   │   ├── 📄 static_analyzer.rs   # Analyse AST (syn)
+│   │   ├── 📄 dynamic_analyzer.rs  # Analyse runtime
+│   │   ├── 📄 vulnerability_db.rs  # Base CVE
+│   │   ├── 📂 rules/               # Règles personnalisables
+│   │   │   ├── 📄 unsafe_rule.rs
+│   │   │   ├── 📄 injection_rule.rs
+│   │   │   ├── 📄 hardcoded_rule.rs
+│   │   │   └── 📄 dependencies_rule.rs
+│   │   ├── 📄 report.rs            # Formatteur de rapport
+│   │   └── 📄 mod.rs
+│   │
+│   ├── 📂 training/                 # 🆕 ENTRAÎNEMENT LOCAL
+│   │   ├── 📄 mod.rs               # Module training
+│   │   ├── 📄 dataset.rs           # Gestion des données
+│   │   └── 📄 trainer.rs           # Boucle d'entraînement
+│   │
+│   ├── 📂 storage/                  # 💾 PERSISTANCE
+│   │   ├── 📄 history.rs           # SQLite
+│   │   ├── 📄 vector_store.rs      # LanceDB (mémoire longue)
+│   │   └── 📂 migrations/
+│   │
+│   ├── 📂 config/                   # ⚙️ CONFIGURATION
+│   │   ├── 📄 settings.rs
+│   │   └── 📄 loader.rs
+│   │
+│   ├── 📂 utils/                    # 🔧 OUTILS
+│   │   ├── 📄 logger.rs
+│   │   ├── 📄 crypto.rs
+│   │   ├── 📄 hash.rs
+│   │   └── 📄 errors.rs
+│   │
+│   └── 📄 main.rs                   # 🚀 POINT D'ENTRÉE
+│
+├── 📂 sandbox/                      # DOSSIER D'EXÉCUTION (gitignoré)
+│   ├── 📂 tasks/                   # Tâches générées par l'IA
+│   └── 📂 tmp/                     # Fichiers temporaires
+│
+├── 📂 data/                         # DONNÉES PERSISTANTES
+│   ├── 📄 history.db               # Base SQLite
+│   ├── 📂 vector_db/               # Base vectorielle
+│   ├── 📂 models/                  # Modèles entraînés
+│   │   └── 📂 fine_tuned/
+│   └── 📄 training_data.json       # Dataset d'entraînement
+│
+├── 📂 scripts/                      # SCRIPTS UTILITAIRES
+│   ├── 📄 start.sh                 # Démarrage
+│   ├── 📄 stop.sh                  # Arrêt
+│   ├── 📄 health_check.sh          # Vérification santé
+│   └── 📄 analyze_project.sh       # 📊 CE SCRIPT
+│
+├── 📂 reports/                      # RAPPORTS GÉNÉRÉS
+│
+├── 📄 Cargo.toml                   # Dépendances
+├── 📄 Cargo.lock                   # Verrouillage
+├── 📄 .env                         # Configuration (API keys)
+├── 📄 .env.example                 # Template
+├── 📄 .gitignore
+└── 📄 README.md
+
+🆕 NOUVEAUTÉS :
+├── src/training/      → Entraînement local du LLM
+├── src/agent/llm_local.rs → Modèle local Candle
+├── data/models/       → Stockage des modèles entraînés
+└── api/v1/train       → Endpoint d'entraînement

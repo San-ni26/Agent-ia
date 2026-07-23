@@ -1,0 +1,50 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                    🔄 ARBRE DES APPELS                       ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📥 REQUÊTE API
+    │
+    ├── POST /api/v1/chat
+    │       │
+    │       └── chat_handler()
+    │               │
+    │               └── Orchestrator::process_user_request()
+    │                       │
+    │                       ├── LLM Local / API
+    │                       │       └── generate_code()
+    │                       │
+    │                       ├── Audit
+    │                       │       ├── static_analyzer::analyze()
+    │                       │       │       ├── UnsafeRule::check()
+    │                       │       │       ├── InjectionRule::check()
+    │                       │       │       ├── HardcodedRule::check()
+    │                       │       │       └── DependenciesRule::check()
+    │                       │       │
+    │                       │       └── llm_local::audit() (si local)
+    │                       │
+    │                       ├── Sandbox
+    │                       │       ├── DockerExecutor::execute()
+    │                       │       │       └── bollard API
+    │                       │       └── NativeExecutor::execute()
+    │                       │               └── std::process::Command
+    │                       │
+    │                       └── Memory
+    │                               └── AgentMemory::add()
+    │
+    ├── POST /api/v1/train (🆕)
+    │       │
+    │       └── train_handler()
+    │               │
+    │               ├── Dataset::from_conversations()
+    │               ├── Dataset::augment()
+    │               └── Trainer::train()
+    │                       │
+    │                       └── LocalLLM::fine_tune()
+    │
+    ├── GET /health
+    │       │
+    │       └── health_handler()
+    │
+    └── GET /docs
+            │
+            └── docs_handler()

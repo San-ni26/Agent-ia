@@ -1,0 +1,73 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                    🚀 FONCTIONNALITÉS                        ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────┐
+│ 1. 🧠 GÉNÉRATION DE CODE                                   │
+├─────────────────────────────────────────────────────────────┤
+│  • LLM local (Phi-3 Mini) ou API (OpenAI)                  │
+│  • Support: Rust, Python, JavaScript, Go, etc.             │
+│  • Génération contextuelle (fichier ouvert)                │
+│  • Complétion de code en temps réel                        │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ 2. 🔍 AUDIT DE SÉCURITÉ                                    │
+├─────────────────────────────────────────────────────────────┤
+│  • ✅ Analyse statique (AST)                               │
+│  • ✅ Détection de unsafe                                  │
+│  • ✅ Injection SQL/Command                                │
+│  • ✅ Secrets en dur (password, API keys)                  │
+│  • ✅ Dépendances vulnérables (CVE)                        │
+│  • ✅ Analyse dynamique (runtime)                          │
+│  • ✅ Rapport détaillé (JSON/Text)                         │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ 3. 🔒 EXÉCUTION SANDBOXÉE                                  │
+├─────────────────────────────────────────────────────────────┤
+│  • Docker (production) ou natif (dev)                      │
+│  • Limitation CPU/RAM                                      │
+│  • Timeout configurable                                    │
+│  • Isolation réseau                                        │
+│  • Nettoyage automatique                                   │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ 4. 🧠 ENTRAÎNEMENT LOCAL - 🆕                             │
+├─────────────────────────────────────────────────────────────┤
+│  • Fine-tuning du modèle local                            │
+│  • Dataset personnalisé                                   │
+│  • Augmentation des données                               │
+│  • Entraînement en arrière-plan                           │
+│  • Sauvegarde automatique                                 │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ 5. 💾 MÉMOIRE LONGUE TERME                                 │
+├─────────────────────────────────────────────────────────────┤
+│  • Base vectorielle (LanceDB)                             │
+│  • Recherche sémantique                                   │
+│  • Historique des conversations                           │
+│  • Contextualisation automatique                          │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ 6. 🌐 API REST                                             │
+├─────────────────────────────────────────────────────────────┤
+│  POST  /api/v1/chat      → Génération + Audit             │
+│  POST  /api/v1/audit     → Audit seulement                │
+│  POST  /api/v1/execute   → Exécution seulement            │
+│  GET   /api/v1/memory    → Historique                     │
+│  POST  /api/v1/train     → Entraînement local 🆕          │
+│  GET   /health           → Statut                         │
+│  GET   /docs             → Documentation                  │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ 7. 📊 MONITORING                                           │
+├─────────────────────────────────────────────────────────────┤
+│  • Logs structurés (tracing)                               │
+│  • Métriques de performance                                │
+│  • Health checks                                          │
+└─────────────────────────────────────────────────────────────┘

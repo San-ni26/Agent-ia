@@ -1,0 +1,53 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                    📦 DÉPENDANCES PRINCIPALES                 ║
+╚═══════════════════════════════════════════════════════════════╝
+
+🔵 SERVEUR HTTP
+├── axum = "0.7"          → Framework web
+├── tower = "0.4"         → Middleware
+├── tower-http = "0.5"    → CORS, tracing
+├── hyper = "1.0"         → HTTP engine
+└── tokio = "1.40"        → Runtime asynchrone
+
+🟢 SÉRIALISATION
+├── serde = "1.0"         → Sérialisation
+└── serde_json = "1.0"    → JSON
+
+🟣 CLIENT HTTP
+└── reqwest = "0.12"      → Appels API externes
+
+🔴 ANALYSE DE CODE
+├── syn = "2.0"           → Parser AST (Rust)
+└── proc-macro2 = "1.0"   → Outils macros
+
+🟠 EXÉCUTION SANDBOX
+└── bollard = "0.17"      → API Docker
+
+🧠 IA / ML (LOCAL) - 🆕
+├── candle-core = "0.7"   → Framework ML Rust
+├── candle-transformers = "0.7" → Modèles transformers
+├── tokenizers = "0.19"   → Tokenization
+└── hf-hub = "0.3"        → Hugging Face Hub
+
+💾 BASE DE DONNÉES
+├── lance-db = "0.10"     → Base vectorielle (mémoire longue)
+└── sqlx = "0.8"          → SQLite (historique)
+
+⚙️ CONFIGURATION
+├── dotenvy = "0.15"      → Variables d'environnement
+└── config = "0.14"       → Configuration structurée
+
+📊 LOGGING
+├── tracing = "0.1"       → Logs structurés
+└── tracing-subscriber = "0.3" → Formateur de logs
+
+🔧 UTILITAIRES
+├── anyhow = "1.0"        → Gestion d'erreurs
+├── thiserror = "1.0"     → Erreurs personnalisées
+├── uuid = "1.10"         → IDs uniques
+├── chrono = "0.4"        → Dates et heures
+├── tempfile = "3.14"     → Fichiers temporaires
+├── rand = "0.8"          → Génération aléatoire
+└── rayon = "1.10"        → Parallélisation (entraînement)
+
+📦 TOTAL: 48 crates principales + ~200 dépendances transitives

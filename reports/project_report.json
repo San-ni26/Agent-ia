@@ -1,0 +1,31 @@
+{
+    "project": "Agent Core",
+    "version": "0.1.0",
+    "language": "Rust",
+    "architecture": "API REST + Agent LLM",
+    "features": [
+        "Génération de code",
+        "Audit de sécurité",
+        "Exécution sandboxée",
+        "Entraînement local",
+        "Mémoire longue terme"
+    ],
+    "modules": {
+        "api": {"files": 8, "endpoints": 7},
+        "agent": {"files": 6, "models": "Phi-3 Mini"},
+        "sandbox": {"files": 4, "runtimes": ["Docker", "Native"]},
+        "audit": {"files": 9, "rules": 4},
+        "training": {"files": 3, "type": "Fine-tuning"},
+        "storage": {"files": 3, "databases": ["SQLite", "LanceDB"]},
+        "config": {"files": 2},
+        "utils": {"files": 4}
+    },
+    "dependencies": {
+        "direct": $(cargo tree --depth 0 2>/dev/null | wc -l | xargs),
+        "total": $(cargo tree 2>/dev/null | wc -l | xargs)
+    },
+    "metrics": {
+        "rust_files": $(find src -name "*.rs" 2>/dev/null | wc -l | xargs),
+        "lines_of_code": $(find src -name "*.rs" -exec cat {} \; 2>/dev/null | wc -l | xargs)
+    }
+}

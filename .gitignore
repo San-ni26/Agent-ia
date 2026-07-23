@@ -1,0 +1,8 @@
+/target/
+/data/
+/sandbox/tasks/
+/sandbox/tmp/
+.env
+*.db
+*.sqlite
+*.log

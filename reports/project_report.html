@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Agent Core - Rapport de Projet</title>
+    <style>
+        body { font-family: monospace; background: #1e1e2e; color: #cdd6f4; padding: 20px; }
+        h1 { color: #89b4fa; }
+        h2 { color: #a6e3a1; }
+        .module { background: #313244; padding: 10px; margin: 5px 0; border-radius: 5px; }
+        .feature { color: #f9e2af; }
+        .highlight { color: #f38ba8; }
+        pre { background: #11111b; padding: 15px; border-radius: 8px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>🚀 Agent Core - Rapport de Projet</h1>
+    <p><strong>Version:</strong> 0.1.0</p>
+    <p><strong>Langage:</strong> Rust</p>
+    <p><strong>Architecture:</strong> API REST + Agent LLM Local</p>
+    
+    <h2>📦 Modules</h2>
+    <div class="module">🧠 Agent - Cerveau IA (LLM Local + API)</div>
+    <div class="module">🔍 Audit - Sécurité et Analyse</div>
+    <div class="module">🔒 Sandbox - Exécution Isolée</div>
+    <div class="module">🧠 Training - Entraînement Local</div>
+    <div class="module">💾 Storage - Persistance</div>
+    <div class="module">🌐 API - Interface REST</div>
+    
+    <h2>✨ Fonctionnalités</h2>
+    <ul>
+        <li class="feature">✅ Génération de code (Rust, Python, JS, etc.)</li>
+        <li class="feature">✅ Audit de sécurité (statique + dynamique)</li>
+        <li class="feature">✅ Exécution sandboxée (Docker/Natif)</li>
+        <li class="feature">✅ Entraînement local (fine-tuning)</li>
+        <li class="feature">✅ Mémoire longue terme (vectorielle)</li>
+    </ul>
+    
+    <h2>🌐 Endpoints API</h2>
+    <pre>
+POST /api/v1/chat     → Génération + Audit
+POST /api/v1/audit    → Audit seulement
+POST /api/v1/execute  → Exécution seulement
+GET  /api/v1/memory   → Historique
+POST /api/v1/train    → Entraînement local 🆕
+GET  /health          → Statut
+GET  /docs            → Documentation
+    </pre>
+    
+    <h2>📊 Métriques</h2>
+    <pre>
+Fichiers Rust: $(find src -name "*.rs" 2>/dev/null | wc -l | xargs)
+Lignes de code: $(find src -name "*.rs" -exec cat {} \; 2>/dev/null | wc -l | xargs)
+Dépendances directes: $(cargo tree --depth 0 2>/dev/null | wc -l | xargs)
+    </pre>
+    
+    <p style="margin-top: 20px; color: #6c7086;">Rapport généré le $(date)</p>
+</body>
+</html>
